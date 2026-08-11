@@ -1,0 +1,11 @@
+# Raw source material — not for publishing
+assets-raw-content/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
