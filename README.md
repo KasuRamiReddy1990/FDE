@@ -2,6 +2,8 @@
 
 **A practical, project-based learning hub to become a Forward Deployed Engineer in the AI era.**
 
+📖 **Printable book:** [Download the A4 PDF](FDE-BOOK.pdf) · [Read the Markdown edition](FDE-BOOK.md)
+
 ---
 
 [![GitHub Stars](https://img.shields.io/github/stars/techmahato/forward-deployed-engineer-roadmap?style=social)](https://github.com/techmahato/forward-deployed-engineer-roadmap)

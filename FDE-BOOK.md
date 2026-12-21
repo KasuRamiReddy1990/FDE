@@ -1,373 +1,37 @@
-# Forward Deployed Engineer (FDE) Book
-
-**The complete FDE roadmap, project guides, career resources, and case studies — consolidated from every README in this repository.**
-
-**Edition:** 2026-12-21
-
+---
+title: "The Forward Deployed Engineer"
+subtitle: "A Practical Field Guide to Building Production AI"
+author: "Arbind Kumar Mahato"
+date: "2026 Edition"
 ---
 
-## Contents
+*A practical, project-based field guide to solving customer problems with software, data, and AI.*
 
-1. Forward Deployed Engineer (FDE) Roadmap
-2. 00 — FDE Roadmap Overview
-3. 01 — Software Engineering for FDEs
-4. 02 — Cloud Engineering for FDEs
-5. 03 — DevOps Platform for FDEs
-6. 04 — SRE & Observability for FDEs
-7. 05 — AI Engineering for FDEs
-8. 06 — Large Language Models (LLMs)
-9. 07 — Retrieval-Augmented Generation (RAG)
-10. 08 — Agentic AI
-11. 09 — AI Security
-12. 10 — Enterprise AI
-13. 11 — System Design for FDEs
-14. 12 — Business Consulting for FDEs
-15. Project 01 — AI Email Automation
-16. Project 02 — Enterprise RAG
-17. Project 03 — AI Invoice Processor
-18. Project 04 — Customer Support Agent
-19. Project 05 — AI Operations Agent
-20. Project 06 — Enterprise AI Platform
-21. Career 01 — FDE Career Path
-22. Career 02 — FDE Skills Inventory
-23. Career 03 — FDE vs. AI Engineer
-24. Career 04 — FDE vs. Solutions Architect
-25. Career 05 — FDE Interview Guide
-26. Case Study 01 — Fintech: AI-Powered Compliance Document Review
-27. Case Study 02 — Healthcare: Clinical Documentation Assistant
-28. Case Study 03 — E-Commerce: AI-Powered Customer Support at Scale
-29. Case Study 04 — Logistics: AI-Powered Operations Intelligence
+## A note to the reader
 
----
+A Forward Deployed Engineer (FDE) works close to customers, turning difficult business problems into systems that work in production. The role combines software and AI engineering with cloud operations, product judgment, and clear communication. The work begins with the problem—not with a preferred technology—and succeeds when it creates a measurable business outcome.
 
-## Forward Deployed Engineer (FDE) Roadmap
+This book brings together a learning roadmap, hands-on project guides, career resources, and industry case studies. It is designed for engineers with basic programming experience; a research background in machine learning is not required.
 
-**Source:** `README.md`
+## How to use this book
 
-# Forward Deployed Engineer (FDE) Roadmap
+The first thirteen chapters build a learning path from software and cloud foundations through AI engineering, enterprise systems, and consulting. Work through them in order if you are new to production AI. If you already have strong engineering fundamentals, focus on the AI and enterprise chapters, then revisit any gaps.
 
-**A practical, project-based learning hub to become a Forward Deployed Engineer in the AI era.**
+The project guides turn those skills into portfolio work. Build one project end to end, write down the user problem and success measures, and be ready to explain your design choices, trade-offs, evaluation, security, and operating plan. The career chapters help you assess your strengths and prepare for interviews. The final case studies show how the same engineering principles change across regulated, clinical, retail, and logistics settings.
 
----
+## A practical mindset
 
-[![GitHub Stars](https://img.shields.io/github/stars/techmahato/forward-deployed-engineer-roadmap?style=social)](https://github.com/techmahato/forward-deployed-engineer-roadmap)
-[![GitHub Forks](https://img.shields.io/github/forks/techmahato/forward-deployed-engineer-roadmap?style=social)](https://github.com/techmahato/forward-deployed-engineer-roadmap/fork)
-[![GitHub Watchers](https://img.shields.io/github/watchers/techmahato/forward-deployed-engineer-roadmap?style=social)](https://github.com/techmahato/forward-deployed-engineer-roadmap)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/techmahato/forward-deployed-engineer-roadmap/pulls)
-[![Maintained](https://img.shields.io/badge/Maintained-yes-green.svg)](https://github.com/techmahato/forward-deployed-engineer-roadmap)
+Keep three questions in view throughout the book:
 
-[![YouTube](https://img.shields.io/badge/YouTube-TechMahato-red?logo=youtube)](https://www.youtube.com/@techmahato)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ArbindMahato-blue?logo=linkedin)](https://www.linkedin.com/in/arbindmahato/)
-[![Medium](https://img.shields.io/badge/Medium-@techmahato-black?logo=medium)](http://medium.com/@techmahato)
-[![Website](https://img.shields.io/badge/Website-techmahato.com-orange)](https://techmahato.com)
-[![GitHub](https://img.shields.io/badge/GitHub-techmahato-black?logo=github)](https://github.com/techmahato/)
+1. What costly or frustrating customer workflow are we improving?
+2. What is the smallest reliable solution that can prove value?
+3. How will we measure, secure, operate, and hand off that solution?
 
----
-
-> ⭐ **If this roadmap helps you, please Star and Fork this repository!**
-> It helps more engineers discover this resource and motivates continued updates.
->
-> 👉 [⭐ Star this repo](https://github.com/techmahato/forward-deployed-engineer-roadmap) · [🍴 Fork this repo](https://github.com/techmahato/forward-deployed-engineer-roadmap/fork) · [📺 Watch on YouTube](https://www.youtube.com/@techmahato)
-
----
-
-## Table of Contents
-
-- [What is a Forward Deployed Engineer?](#what-is-a-forward-deployed-engineer)
-- [Why This Roadmap?](#why-this-roadmap)
-- [Who This Is For](#who-this-is-for)
-- [Skill Map](#skill-map)
-- [Roadmap](#roadmap)
-- [Projects](#projects)
-- [Case Studies](#case-studies)
-- [Career](#career)
-- [How to Use This Roadmap](#how-to-use-this-roadmap)
-- [Repository Structure](#repository-structure)
-- [About the Author](#-about-the-author)
-- [Support This Project](#-support-this-project)
-- [Contributing](#contributing)
-
----
-
-## What is a Forward Deployed Engineer?
-
-A **Forward Deployed Engineer (FDE)** is a customer-facing technical engineer who embeds with enterprise clients to solve real business problems using AI, software, and data. FDEs don't just recommend solutions — they build them on-site, at speed, in production.
-
-FDEs operate at the intersection of five disciplines:
-
-| Discipline | Role in FDE Work |
-|---|---|
-| **Software Engineering** | Build production-grade systems and integrations |
-| **AI Engineering** | Design and deploy LLM-powered solutions |
-| **Cloud & DevOps** | Deploy, scale, and operate reliably on cloud infrastructure |
-| **Product Thinking** | Translate business needs into technical solutions |
-| **Consulting** | Discover problems, communicate ROI, influence decisions |
-
-### The FDE Mindset
-
-> **Problem First → Technology Second → Business Outcome Always**
-
-Companies like **OpenAI, Anthropic, Palantir, Scale AI, Cohere, and Databricks** hire FDEs to deploy AI at enterprise customers. This roadmap teaches you how to think and build like one.
-
----
-
-## Why This Roadmap?
-
-Most AI and DevOps learning resources teach skills in isolation. This roadmap is different:
-
-- **Project-based from day one** — every skill ties to a real deliverable you can put in your portfolio
-- **Enterprise-focused** — covers ERP/CRM integration, multi-tenancy, AI governance, and FinOps that other roadmaps skip
-- **End-to-end coverage** — from Python APIs to multi-agent LangGraph systems to communicating ROI to a CTO
-- **FDE-specific framing** — every module is anchored to customer-facing AI deployment scenarios
-- **Built by a practitioner** — created by a working Senior Cloud & DevOps Engineer with real corporate training experience
-
----
-
-## Who This Is For
-
-This roadmap is built for engineers who want to:
-
-- Build production-grade AI solutions for enterprise customers
-- Work at companies like OpenAI, Anthropic, Palantir, Scale AI, Cohere, or Databricks
-- Transition from software engineering, ML engineering, or DevOps into AI deployment work
-- Develop full-stack skills to take a problem from discovery through production
-- Land an FDE, AI Solutions Engineer, or Technical Customer Success Engineer role
-
-**Prerequisites:** Basic programming experience. No ML research background required.
-
----
-
-## Skill Map
-
-### Layer Overview
-
-| Layer | Modules | What You Learn |
-|---|---|---|
-| **Foundation** | 01–04 | Python, Cloud, DevOps, SRE — the engineering base every FDE needs |
-| **AI Core** | 05–09 | LLM APIs, RAG, Agents, AI Security — the AI deployment layer |
-| **Enterprise** | 10–12 | Enterprise integration, system design, business consulting |
-
-### Full Skill Coverage
-
-| Skill Area | Module |
-|---|---|
-| Python, REST APIs, Testing, Design Patterns | [01 — Software Engineering](01-roadmap/01-software-engineering/README.md) |
-| AWS/Azure/GCP, Terraform, Docker, IAM | [02 — Cloud Engineering](01-roadmap/02-cloud-engineering/README.md) |
-| CI/CD, Kubernetes, GitOps, Secrets Management | [03 — DevOps Platform](01-roadmap/03-devops-platform/README.md) |
-| SLIs/SLOs, Prometheus, Grafana, OpenTelemetry | [04 — SRE & Observability](01-roadmap/04-sre-observability/README.md) |
-| LLM APIs, Prompt Engineering, Embeddings, Evaluation | [05 — AI Engineering](01-roadmap/05-ai-engineering/README.md) |
-| GPT-4, Claude, Llama, Token Economics, Fine-tuning | [06 — LLMs](01-roadmap/06-llms/README.md) |
-| RAG Architecture, Chunking, Vector Search, RAGAS | [07 — RAG](01-roadmap/07-rag/README.md) |
-| Agents, ReAct, LangGraph, CrewAI, AutoGen | [08 — Agentic AI](01-roadmap/08-agentic-ai/README.md) |
-| Prompt Injection, OWASP LLM Top 10, Guardrails, PII | [09 — AI Security](01-roadmap/09-ai-security/README.md) |
-| ERP/CRM/ITSM Integration, AI FinOps, Governance | [10 — Enterprise AI](01-roadmap/10-enterprise-ai/README.md) |
-| Scalability, CAP Theorem, API Design, Caching, Queuing | [11 — System Design](01-roadmap/11-system-design/README.md) |
-| Discovery Workshops, ROI Modeling, Executive Communication | [12 — Business Consulting](01-roadmap/12-business-consulting/README.md) |
-
----
-
-## Roadmap
-
-### Layer 1: Foundation
-
-Build the engineering base. Without this layer, AI work is fragile and undeployable.
-
-| # | Module | What You Learn |
-|---|---|---|
-| 00 | [Overview](01-roadmap/00-overview/README.md) | FDE definition, mindset, skill map, how to navigate this roadmap |
-| 01 | [Software Engineering](01-roadmap/01-software-engineering/README.md) | Python, REST APIs, databases, testing, design patterns |
-| 02 | [Cloud Engineering](01-roadmap/02-cloud-engineering/README.md) | AWS core services, Terraform, containers, IAM, networking |
-| 03 | [DevOps Platform](01-roadmap/03-devops-platform/README.md) | CI/CD pipelines, Docker Compose, Kubernetes basics, secrets management |
-| 04 | [SRE & Observability](01-roadmap/04-sre-observability/README.md) | Logging, metrics, tracing, alerting, incident response |
-
-### Layer 2: AI Core
-
-The AI deployment layer. Build, evaluate, secure, and scale AI systems in production.
-
-| # | Module | What You Learn |
-|---|---|---|
-| 05 | [AI Engineering](01-roadmap/05-ai-engineering/README.md) | LLM APIs, prompt engineering, embeddings, AI pipelines, evaluation |
-| 06 | [LLMs](01-roadmap/06-llms/README.md) | How LLMs work, major model families, fine-tuning vs RAG tradeoffs |
-| 07 | [RAG](01-roadmap/07-rag/README.md) | Full RAG pipeline: load, chunk, embed, retrieve, rerank, generate |
-| 08 | [Agentic AI](01-roadmap/08-agentic-ai/README.md) | ReAct loops, tool use, multi-agent systems, LangGraph, CrewAI |
-| 09 | [AI Security](01-roadmap/09-ai-security/README.md) | Prompt injection, OWASP LLM Top 10, guardrails, PII handling |
-
-### Layer 3: Enterprise
-
-The FDE differentiator. Most engineers skip this layer — it's what separates FDE work from internal ML engineering.
-
-| # | Module | What You Learn |
-|---|---|---|
-| 10 | [Enterprise AI](01-roadmap/10-enterprise-ai/README.md) | ERP/CRM integration, data governance, AI FinOps, compliance |
-| 11 | [System Design](01-roadmap/11-system-design/README.md) | Scalability, reliability, API design, caching, queueing patterns |
-| 12 | [Business Consulting](01-roadmap/12-business-consulting/README.md) | Discovery workshops, stakeholder mapping, ROI modeling, exec communication |
-
----
-
-## Projects
-
-End-to-end projects that combine multiple skills across all three layers. Build these for your FDE portfolio — each is designed to be walked through both technically and from a business perspective.
-
-| # | Project | Core Skills |
-|---|---|---|
-| 01 | [AI Email Automation](02-projects/01-ai-email-automation/README.md) | LLM classification, RAG, email API integration |
-| 02 | [Enterprise RAG](02-projects/02-enterprise-rag/README.md) | Full RAG pipeline, access control, evaluation with RAGAS |
-| 03 | [AI Invoice Processor](02-projects/03-ai-invoice-processor/README.md) | Vision models, structured extraction, SAP integration |
-| 04 | [Customer Support Agent](02-projects/04-customer-support-agent/README.md) | LangGraph agent, tool use, Zendesk integration |
-| 05 | [AI Operations Agent](02-projects/05-ai-operations-agent/README.md) | Autonomous ops, Kubernetes tools, incident response automation |
-| 06 | [Enterprise AI Platform](02-projects/06-enterprise-ai-platform/README.md) | AI gateway, multi-tenancy, model routing, FinOps dashboard |
-
----
-
-## Case Studies
-
-Real-world deployment scenarios with architecture decisions, tradeoffs, and lessons learned.
-
-| Industry | Case Study | What You Learn |
-|---|---|---|
-| Fintech | [AI Compliance Document Review](04-case-studies/01-fintech/README.md) | Regulated AI, audit trails, document intelligence |
-| Healthcare | [Clinical Documentation Assistant](04-case-studies/02-healthcare/README.md) | HIPAA constraints, clinical NLP, EHR integration |
-| E-Commerce | [AI Customer Support at Scale](04-case-studies/03-ecommerce/README.md) | High-volume agent systems, escalation logic, CRM sync |
-| Logistics | [AI Operations Intelligence](04-case-studies/04-logistics/README.md) | Real-time data pipelines, predictive ops, fleet integration |
-
----
-
-## Career
-
-Resources to help you land and grow in an FDE role.
-
-| Resource | What It Covers |
-|---|---|
-| [FDE Career Path](03-career/01-fde-career-path/README.md) | Levels, transitions in/out, skills that accelerate growth |
-| [FDE Skills Inventory](03-career/02-fde-skills/README.md) | Full skills list with self-assessment template |
-| [FDE vs. AI Engineer](03-career/03-fde-vs-ai-engineer/README.md) | Key differences, when to choose each path |
-| [FDE vs. Solutions Architect](03-career/04-fde-vs-solutions-architect/README.md) | Role spectrum, overlap, and differentiation |
-| [FDE Interview Guide](03-career/05-fde-interview-guide/README.md) | Interview rounds, prep strategies, common questions and answers |
-
----
-
-## How to Use This Roadmap
-
-**Starting from scratch?**
-Go through modules in order: **01 → 12**. Each module links to the next. Tackle projects as you complete the relevant modules. Expect 6–12 months for a thorough pass.
-
-**Strong software engineering background?**
-Skip to [05 — AI Engineering](01-roadmap/05-ai-engineering/README.md) and work through the AI Core and Enterprise layers. Return to Foundation modules only for specific gaps.
-
-**Already doing ML or AI work?**
-Focus on [10 — Enterprise AI](01-roadmap/10-enterprise-ai/README.md), [11 — System Design](01-roadmap/11-system-design/README.md), and [12 — Business Consulting](01-roadmap/12-business-consulting/README.md) — these layers differentiate FDE from internal ML engineering.
-
-**Preparing for interviews?**
-Start with the [FDE Interview Guide](03-career/05-fde-interview-guide/README.md). Build at least one project and be able to walk through it technically and from a business outcome perspective.
-
----
-
-## Repository Structure
-
-```
-forward-deployed-engineer-roadmap/
-├── README.md                              ← You are here
-├── 01-roadmap/                            ← Learning modules (00–12)
-│   ├── 00-overview/README.md
-│   ├── 01-software-engineering/README.md
-│   ├── 02-cloud-engineering/README.md
-│   ├── 03-devops-platform/README.md
-│   ├── 04-sre-observability/README.md
-│   ├── 05-ai-engineering/README.md
-│   ├── 06-llms/README.md
-│   ├── 07-rag/README.md
-│   ├── 08-agentic-ai/README.md
-│   ├── 09-ai-security/README.md
-│   ├── 10-enterprise-ai/README.md
-│   ├── 11-system-design/README.md
-│   └── 12-business-consulting/README.md
-├── 02-projects/                           ← End-to-end project guides
-│   ├── 01-ai-email-automation/README.md
-│   ├── 02-enterprise-rag/README.md
-│   ├── 03-ai-invoice-processor/README.md
-│   ├── 04-customer-support-agent/README.md
-│   ├── 05-ai-operations-agent/README.md
-│   └── 06-enterprise-ai-platform/README.md
-├── 03-career/                             ← Career guides and interview prep
-│   ├── 01-fde-career-path/README.md
-│   ├── 02-fde-skills/README.md
-│   ├── 03-fde-vs-ai-engineer/README.md
-│   ├── 04-fde-vs-solutions-architect/README.md
-│   └── 05-fde-interview-guide/README.md
-├── 04-case-studies/                       ← Real deployment scenarios
-│   ├── 01-fintech/README.md
-│   ├── 02-healthcare/README.md
-│   ├── 03-ecommerce/README.md
-│   └── 04-logistics/README.md
-└── 05-docs/                               ← Architecture diagrams and resources
-    ├── architecture/
-    ├── diagrams/
-    └── resources/
-```
-
----
-
-## 👨‍💻 About the Author
-
-**[Arbind Kumar Mahato](https://techmahato.com)** — *Senior Cloud & DevOps Engineer | AWS Community Builder | AI & Agentic AI Corporate Trainer*
-
-Arbind Kumar Mahato is a Senior Cloud & DevOps Engineer specializing in AWS, Kubernetes, Terraform, Platform Engineering, DevSecOps, and AI-driven automation. He creates practical, hands-on content focused on cloud, DevOps, Kubernetes, AI engineering, and modern platform engineering.
-
-Under the **Tech Mahato** brand — *India's #1 Cloud DevOps & Agentic AI Training* — Arbind has trained hundreds of engineers across India in cloud-native and AI technologies through live workshops, corporate training, and free YouTube content.
-
-### Connect & Follow
-
-| Platform | Link |
-|---|---|
-| 🌐 Website | [techmahato.com](https://techmahato.com) |
-| 📺 YouTube | [youtube.com/@techmahato](https://www.youtube.com/@techmahato) |
-| 💼 LinkedIn | [linkedin.com/in/arbindmahato](https://www.linkedin.com/in/arbindmahato/) |
-| ✍️ Medium | [medium.com/@techmahato](http://medium.com/@techmahato) |
-| 💻 GitHub | [github.com/techmahato](https://github.com/techmahato/) |
-
-> 📺 **Subscribe to [Tech Mahato on YouTube](https://www.youtube.com/@techmahato)** for free video content on Cloud, DevOps, Kubernetes, Terraform, and Agentic AI.
-
----
-
-## 🌟 Support This Project
-
-If this roadmap helped you:
-
-- ⭐ **[Star the repository](https://github.com/techmahato/forward-deployed-engineer-roadmap)** — it helps others discover this resource
-- 🍴 **[Fork and personalize](https://github.com/techmahato/forward-deployed-engineer-roadmap/fork)** — adapt it to your own learning journey
-- 📢 **Share with your network** — help other engineers find their path to FDE
-- 📺 **[Subscribe on YouTube](https://www.youtube.com/@techmahato)** — free cloud, DevOps, and AI content every week
-- 💼 **[Connect on LinkedIn](https://www.linkedin.com/in/arbindmahato/)** — stay updated on new content
-- ✍️ **[Follow on Medium](http://medium.com/@techmahato)** — deep-dive articles on cloud and AI
-
----
-
-## Contributing
-
-Contributions are welcome. Before opening a PR:
-
-- Follow the naming convention: `lowercase-kebab-case` for all folders and files
-- Every folder must have a `README.md` with real, substantive content — no placeholders
-- Content must be technically accurate — cite sources for any statistics or external claims
-- Follow the FDE mindset: practical, business-outcome-oriented, not purely theoretical
-- Verify that all internal links resolve correctly before submitting
-- Keep PRs focused — one topic or fix per PR makes review faster
-
----
-
-*Built with ❤️ by [Arbind Kumar Mahato](https://techmahato.com) | [Tech Mahato](https://www.youtube.com/@techmahato) — India's #1 Cloud DevOps & Agentic AI Training*
-
-*This roadmap is a living document. The AI field moves fast — content is updated as practices evolve.*
-
+Treat code and architecture examples as starting points, not production-ready templates. Verify provider behavior, security requirements, regulations, and costs for the environment in which you work. AI products and APIs change quickly; sound engineering practices and careful measurement remain useful.
 
 ---
 
 <div style="page-break-after: always;"></div>
-
-## 00 — FDE Roadmap Overview
-
-**Source:** `01-roadmap/00-overview/README.md`
 
 # 00 — FDE Roadmap Overview
 
@@ -559,10 +223,6 @@ Start with [01 — Software Engineering](../01-software-engineering/README.md) i
 ---
 
 <div style="page-break-after: always;"></div>
-
-## 01 — Software Engineering for FDEs
-
-**Source:** `01-roadmap/01-software-engineering/README.md`
 
 # 01 — Software Engineering for FDEs
 
@@ -868,10 +528,6 @@ Complete this exercise before moving to the AI modules — the patterns here rep
 ---
 
 <div style="page-break-after: always;"></div>
-
-## 02 — Cloud Engineering for FDEs
-
-**Source:** `01-roadmap/02-cloud-engineering/README.md`
 
 # 02 — Cloud Engineering for FDEs
 
@@ -1220,10 +876,6 @@ FDEs must be cost-aware. Enterprise customers scrutinize cloud bills.
 
 <div style="page-break-after: always;"></div>
 
-## 03 — DevOps Platform for FDEs
-
-**Source:** `01-roadmap/03-devops-platform/README.md`
-
 # 03 — DevOps Platform for FDEs
 
 ## Why DevOps Matters for FDEs
@@ -1545,10 +1197,6 @@ ArgoCD gives you and the customer visibility into exactly what version is runnin
 
 <div style="page-break-after: always;"></div>
 
-## 04 — SRE & Observability for FDEs
-
-**Source:** `01-roadmap/04-sre-observability/README.md`
-
 # 04 — SRE & Observability for FDEs
 
 ## Why Observability Matters for FDEs
@@ -1825,10 +1473,6 @@ When something breaks at a customer site:
 ---
 
 <div style="page-break-after: always;"></div>
-
-## 05 — AI Engineering for FDEs
-
-**Source:** `01-roadmap/05-ai-engineering/README.md`
 
 # 05 — AI Engineering for FDEs
 
@@ -2198,10 +1842,6 @@ class SemanticCache:
 
 <div style="page-break-after: always;"></div>
 
-## 06 — Large Language Models (LLMs)
-
-**Source:** `01-roadmap/06-llms/README.md`
-
 # 06 — Large Language Models (LLMs)
 
 ## What Are LLMs?
@@ -2392,10 +2032,6 @@ Q3: Is it a style/behavior/domain adaptation?
 ---
 
 <div style="page-break-after: always;"></div>
-
-## 07 — Retrieval-Augmented Generation (RAG)
-
-**Source:** `01-roadmap/07-rag/README.md`
 
 # 07 — Retrieval-Augmented Generation (RAG)
 
@@ -2749,10 +2385,6 @@ uvicorn src.api:app --reload
 ---
 
 <div style="page-break-after: always;"></div>
-
-## 08 — Agentic AI
-
-**Source:** `01-roadmap/08-agentic-ai/README.md`
 
 # 08 — Agentic AI
 
@@ -3125,10 +2757,6 @@ def evaluate_agent(agent, test_cases: list[AgentEvalCase]) -> dict:
 
 <div style="page-break-after: always;"></div>
 
-## 09 — AI Security
-
-**Source:** `01-roadmap/09-ai-security/README.md`
-
 # 09 — AI Security
 
 ## Why FDEs Must Embed Security
@@ -3433,10 +3061,6 @@ For any enterprise AI deployment, document and verify:
 
 <div style="page-break-after: always;"></div>
 
-## 10 — Enterprise AI
-
-**Source:** `01-roadmap/10-enterprise-ai/README.md`
-
 # 10 — Enterprise AI
 
 ## What Makes Enterprise AI Different
@@ -3740,10 +3364,6 @@ graph TD
 
 <div style="page-break-after: always;"></div>
 
-## 11 — System Design for FDEs
-
-**Source:** `01-roadmap/11-system-design/README.md`
-
 # 11 — System Design for FDEs
 
 ## Why System Design Matters for FDEs
@@ -4023,10 +3643,6 @@ def process_new_document_event(event: dict):
 ---
 
 <div style="page-break-after: always;"></div>
-
-## 12 — Business Consulting for FDEs
-
-**Source:** `01-roadmap/12-business-consulting/README.md`
 
 # 12 — Business Consulting for FDEs
 
@@ -4354,10 +3970,6 @@ RISKS / BLOCKERS
 
 <div style="page-break-after: always;"></div>
 
-## Project 01 — AI Email Automation
-
-**Source:** `02-projects/01-ai-email-automation/README.md`
-
 # Project 01 — AI Email Automation
 
 ## Business Problem
@@ -4536,10 +4148,6 @@ Measure actual improvements during a 4-week pilot before committing to long-term
 ---
 
 <div style="page-break-after: always;"></div>
-
-## Project 02 — Enterprise RAG
-
-**Source:** `02-projects/02-enterprise-rag/README.md`
 
 # Project 02 — Enterprise RAG
 
@@ -4729,10 +4337,6 @@ Measure during a 4-week pilot with 20-30 active users before committing to proje
 ---
 
 <div style="page-break-after: always;"></div>
-
-## Project 03 — AI Invoice Processor
-
-**Source:** `02-projects/03-ai-invoice-processor/README.md`
 
 # Project 03 — AI Invoice Processor
 
@@ -5046,10 +4650,6 @@ Baseline and measure during pilot (validate, don't invent):
 
 <div style="page-break-after: always;"></div>
 
-## Project 04 — Customer Support Agent
-
-**Source:** `02-projects/04-customer-support-agent/README.md`
-
 # Project 04 — Customer Support Agent
 
 ## Business Problem
@@ -5338,10 +4938,6 @@ Measure during a 4-week pilot before committing to projections:
 ---
 
 <div style="page-break-after: always;"></div>
-
-## Project 05 — AI Operations Agent
-
-**Source:** `02-projects/05-ai-operations-agent/README.md`
 
 # Project 05 — AI Operations Agent
 
@@ -5647,10 +5243,6 @@ Measure during a 4-week production pilot (track, don't project):
 ---
 
 <div style="page-break-after: always;"></div>
-
-## Project 06 — Enterprise AI Platform
-
-**Source:** `02-projects/06-enterprise-ai-platform/README.md`
 
 # Project 06 — Enterprise AI Platform
 
@@ -6012,10 +5604,6 @@ Success for this platform is measured by:
 
 <div style="page-break-after: always;"></div>
 
-## Career 01 — FDE Career Path
-
-**Source:** `03-career/01-fde-career-path/README.md`
-
 # Career 01 — FDE Career Path
 
 ## Overview
@@ -6173,10 +5761,6 @@ FDE roles appear under various titles. Search for combinations of:
 
 <div style="page-break-after: always;"></div>
 
-## Career 02 — FDE Skills Inventory
-
-**Source:** `03-career/02-fde-skills/README.md`
-
 # Career 02 — FDE Skills Inventory
 
 ## How to Use This Skills Inventory
@@ -6333,10 +5917,6 @@ FOCUS FOR NEXT QUARTER: Top 3 skills to level up
 
 <div style="page-break-after: always;"></div>
 
-## Career 03 — FDE vs. AI Engineer
-
-**Source:** `03-career/03-fde-vs-ai-engineer/README.md`
-
 # Career 03 — FDE vs. AI Engineer
 
 ## The Question
@@ -6453,10 +6033,6 @@ Do not rely on this guide for salary information. Check:
 
 <div style="page-break-after: always;"></div>
 
-## Career 04 — FDE vs. Solutions Architect
-
-**Source:** `03-career/04-fde-vs-solutions-architect/README.md`
-
 # Career 04 — FDE vs. Solutions Architect
 
 ## The Confusion
@@ -6569,10 +6145,6 @@ Many people move between FDE and SA roles over their careers:
 ---
 
 <div style="page-break-after: always;"></div>
-
-## Career 05 — FDE Interview Guide
-
-**Source:** `03-career/05-fde-interview-guide/README.md`
 
 # Career 05 — FDE Interview Guide
 
@@ -6798,10 +6370,6 @@ What you'd do next:
 
 <div style="page-break-after: always;"></div>
 
-## Case Study 01 — Fintech: AI-Powered Compliance Document Review
-
-**Source:** `04-case-studies/01-fintech/README.md`
-
 # Case Study 01 — Fintech: AI-Powered Compliance Document Review
 
 ## Customer Context
@@ -6936,10 +6504,6 @@ The biggest reported benefit after 3 months wasn't speed — it was that analyst
 ---
 
 <div style="page-break-after: always;"></div>
-
-## Case Study 02 — Healthcare: Clinical Documentation Assistant
-
-**Source:** `04-case-studies/02-healthcare/README.md`
 
 # Case Study 02 — Healthcare: Clinical Documentation Assistant
 
@@ -7087,10 +6651,6 @@ Framing the solution as "reducing burnout" resonated far more with clinical lead
 ---
 
 <div style="page-break-after: always;"></div>
-
-## Case Study 03 — E-Commerce: AI-Powered Customer Support at Scale
-
-**Source:** `04-case-studies/03-ecommerce/README.md`
 
 # Case Study 03 — E-Commerce: AI-Powered Customer Support at Scale
 
@@ -7242,10 +6802,6 @@ Load testing with simulated volume is not the same as real traffic during Black 
 ---
 
 <div style="page-break-after: always;"></div>
-
-## Case Study 04 — Logistics: AI-Powered Operations Intelligence
-
-**Source:** `04-case-studies/04-logistics/README.md`
 
 # Case Study 04 — Logistics: AI-Powered Operations Intelligence
 
